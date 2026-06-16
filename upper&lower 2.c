@@ -1,0 +1,20 @@
+#include<stdio.h>
+int main(){
+	char a;
+	printf("enter the num");
+	scanf("%c",&a);
+//	int a=ch;
+	if(a>=65&&a<=90)
+	{
+		printf("%c is upper case alphabet",a);
+	}
+	else if (a>=97&&a<=122)
+	{
+		printf("%c is lower case alphabet",a);
+	}
+	else 
+	{
+		printf("%c is not a alphabet",a);
+	}
+	return 0;
+}
